@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI Calculator</title>
+</head>
+<body>
+    <script>
+    // Input
+    let weight = parseFloat(prompt("Enter your weight in kg:"));
+    let height = parseFloat(prompt("Enter your height in meters:"));
+
+    // BMI Formula
+    let bmi = weight / (height * height);
+    let category = "";
+
+    // BMI Category
+    if (bmi < 18.5) {
+        category = "Underweight";
+    } else if (bmi >= 18.5 && bmi <= 24.9) {
+        category = "Normal";
+    } else if (bmi >= 25 && bmi <= 29.9) {
+        category = "Overweight";
+    } else {
+        category = "Obese";
+    }
+
+    // Output
+    document.write("<h2>BMI Calculator</h2>");
+    document.write("Weight: " + weight + " kg<br>");
+    document.write("Height: " + height + " m<br>");
+    document.write("BMI: " + bmi.toFixed(2) + "<br>");
+    document.write("Category: <b>" + category + "</b>");
+</script>
+</body>
+</html>

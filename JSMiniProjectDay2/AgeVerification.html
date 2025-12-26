@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Verification System</title>
+</head>
+<body>
+    <h2>Age Verification System</h2>
+    <p id="result"></p>
+
+    <script>
+        // Store user's age
+        let userAge = prompt("Enter your age:");
+
+        // Check eligibility
+        if (userAge >= 18) {
+            document.getElementById("result").innerHTML = "✅ Access Granted";
+        } else {
+            document.getElementById("result").innerHTML = "❌ Access Denied";
+        }
+    </script>
+</body>
+</html>

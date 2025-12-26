@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bill Splitter calculator</title>
+</head>
+<body>
+    <script>
+    // Input
+    let totalBill = parseFloat(prompt("Enter total bill amount:"));
+    let people = parseInt(prompt("Enter number of people:"));
+    let tipPercent = parseFloat(prompt("Enter tip percentage:"));
+
+    // Calculation
+    let tipAmount = (totalBill * tipPercent) / 100;
+    let totalWithTip = totalBill + tipAmount;
+    let perPerson = totalWithTip / people;
+
+    // Output
+    document.write("<h2>Bill Split Summary</h2>");
+    document.write("Total Bill: ₹" + totalBill + "<br>");
+    document.write("Tip Percentage: " + tipPercent + "%<br>");
+    document.write("Tip Amount: ₹" + tipAmount.toFixed(2) + "<br>");
+    document.write("Total Bill (with Tip): ₹" + totalWithTip.toFixed(2) + "<br>");
+    document.write("Each Person Pays: ₹" + perPerson.toFixed(2));
+</script>
+
+</body>
+</html>

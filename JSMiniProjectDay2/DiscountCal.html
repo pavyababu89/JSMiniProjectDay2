@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discount calculator</title>
+</head>
+<body>
+    <script>
+    // Input purchase amount
+    let amount = parseFloat(prompt("Enter purchase amount:"));
+
+    let discount = 0;
+
+    // Discount logic
+    if (amount >= 5000) {
+        discount = 20;
+    } else if (amount >= 3000) {
+        discount = 10;
+    } else {
+        discount = 0;
+    }
+
+    // Calculations
+    let discountAmount = (amount * discount) / 100;
+    let finalAmount = amount - discountAmount;
+
+    // Output
+    document.write("<h2>🛒 Discount Calculator</h2>");
+    document.write("Original Amount: ₹" + amount + "<br>");
+    document.write("Discount Applied: " + discount + "%<br>");
+    document.write("Discount Amount: ₹" + discountAmount + "<br>");
+    document.write("<strong>Final Payable Amount: ₹" + finalAmount + "</strong>");
+</script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voting eligibility System</title>
+</head>
+<body>
+    <script>
+    // User input
+    let citizen = prompt("Enter your country:");
+    let age = Number(prompt("Enter your age:"));
+
+    // Check voting eligibility
+    if (age >= 18 && citizen === "India") {
+        document.write("Eligible to Vote");
+    } else {
+        document.write("Not Eligible to Vote");
+    }
+</script>
+
+
+</body>
+</html>
